@@ -1,0 +1,6 @@
+{
+  "name": "PideYa",
+  "description": "Modular Monolith simulating a distributed multi-country delivery platform with Login, Registration, and Regional persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
